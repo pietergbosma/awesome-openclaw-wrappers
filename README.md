@@ -41,6 +41,7 @@ For side-by-side pricing filters, security breakdowns, and detailed feature matr
 - [OpenClaw Core](https://github.com/openclaw/core) - The original open-source framework.
 - [SafeClaw](https://safeclaw.io) - A security-hardened deployment kit with automated sandboxing and malware scanning.
 - [ClawStack](#) - A pre-configured Docker Compose stack optimized for VPS deployments.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane that runs OpenClaw and Hermes agents on your own Kubernetes with Helm, with every conversation, tool call, log and cost recorded.
 
 ## Mobile & Companion Apps
 *Access your agent on the go.*
